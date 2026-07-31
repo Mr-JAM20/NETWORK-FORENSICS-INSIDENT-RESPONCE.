@@ -1,6 +1,6 @@
 # NETWORK-FORENSICS-INSIDENT-RESPONCE.
 A comprehensive 7-phase portfolio project showcasing Advanced protocal inspection and dissection,Traffic reconstruction and stream following,comprehensive perfomance troubleshooting,advanced statistics and data visualization.
-### 1.Application Layer (Layer 7) Advanced Inspection & Dissection.
+# 1.Application Layer (Layer 7) Advanced Inspection & Dissection.
 This module demonstrates how legacy, unencrypted protocol structures fail to safeguard sensitive authentication data in transit, exposing enterprise assets to active intercept threats.
 
 *   **The Threat Scenario**: A remote user establishes a connection to a legacy intranet portal using unencrypted **HTTP** transport and attempts an authentication sequence. 
