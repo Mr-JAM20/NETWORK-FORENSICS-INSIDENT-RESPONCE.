@@ -36,7 +36,7 @@ tcp.flags.syn == 1 && tcp.flags.ack == 0
 ### The Artifact
 A rapid succession of TCP connection requests targeting sequential port numbers (e.g., 21, 22, 80, 443) from a single source IP address within milliseconds.
 
-### Portfolio Evidence
+### Evidence
 A chart mapping packet frequency against destination ports, showing a clear linear scanning pattern.
 
 ### Security Recommendation
